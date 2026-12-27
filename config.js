@@ -9,6 +9,6 @@
  */
 window.DJ_SITE_CONFIG = {
   djName: "DJ Ritesh",
-  googleSheetApiUrl: "",
+  googleSheetApiUrl: "https://script.google.com/macros/s/AKfycbxMfXvRJuKUob2uieo85JGy1lP_ezr911aGcBjcuNMyibom20ZjSaOdymAQaL7NCGKR/exec",
   autoRefreshMs: 60000,
 };
